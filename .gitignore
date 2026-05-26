@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Секреты
+.env
+
+# База данных и индекс (генерируются автоматически)
+data/bot.db
+data/.chroma/
+
+# macOS
+.DS_Store
